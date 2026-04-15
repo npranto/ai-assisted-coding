@@ -1,0 +1,29 @@
+{
+  "name": "ai-assisted-math",
+  "version": "1.0.0",
+  "description": "Core math utilities with separate export entrypoints for tree-shaking and smaller bundles.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.js"
+    },
+    "./add": {
+      "import": "./src/add.js"
+    },
+    "./subtract": {
+      "import": "./src/subtract.js"
+    },
+    "./multiply": {
+      "import": "./src/multiply.js"
+    },
+    "./divide": {
+      "import": "./src/divide.js"
+    }
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": ["math", "add", "subtract", "multiply", "divide", "utility"],
+  "license": "MIT"
+}
