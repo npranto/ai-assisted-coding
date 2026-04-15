@@ -7,6 +7,7 @@ import {
   subtract as subtractFromIndex,
   multiply as multiplyFromIndex,
   divide as divideFromIndex,
+  divide as divideNamedFromIndex,
 } from '../src/index.js';
 
 describe('ai-assisted-math utilities', () => {
@@ -42,5 +43,7 @@ describe('ai-assisted-math utilities', () => {
   test('divide throws when divisor is zero', () => {
     expect(() => divide(1, 0)).toThrow('Division by zero is not allowed.');
     expect(() => divideNamed(1, 0)).toThrow('Division by zero is not allowed.');
+    expect(() => divideFromIndex(1, 0)).toThrow('Division by zero is not allowed.');
+    expect(() => divideNamedFromIndex(1, 0)).toThrow('Division by zero is not allowed.');
   });
 });

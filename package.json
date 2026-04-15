@@ -41,5 +41,6 @@
     "divide",
     "utility"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "packageManager": "npm@9.8.1"
 }
