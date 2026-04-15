@@ -1,4 +1,5 @@
-/** * Subtracts two numbers.
+/**
+ * Subtracts two numbers.
  *
  * @param {number} a - The minuend.
  * @param {number} b - The subtrahend.

@@ -21,9 +21,25 @@
       "import": "./src/divide.js"
     }
   },
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.2",
+    "babel-jest": "^29.7.0",
+    "jest": "^29.7.0"
+  },
   "files": [
     "src"
   ],
-  "keywords": ["math", "add", "subtract", "multiply", "divide", "utility"],
+  "keywords": [
+    "math",
+    "add",
+    "subtract",
+    "multiply",
+    "divide",
+    "utility"
+  ],
   "license": "MIT"
 }
